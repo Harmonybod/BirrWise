@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "BirrWise",
+            "request": "launch",
+            "mainClass": "birrwise.ui.BirrWiseApp",
+            "vmArgs": "--module-path lib --add-modules javafx.controls --enable-native-access=javafx.graphics"
+        }
+    ]
+}

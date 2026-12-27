@@ -1,0 +1,18 @@
+.root { -fx-font-size: 14px; -fx-background-color: #f4f6f5; -fx-accent: #1b7f5c; }
+.title { -fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #14573f; }
+.screen { -fx-padding: 20; }
+.form { -fx-hgap: 12; -fx-vgap: 12; }
+.filters { -fx-padding: 10 0 10 0; -fx-alignment: center-left; }
+.top-bar { -fx-background-color: #14573f; -fx-padding: 12 20 12 20; }
+.top-bar > .label { -fx-text-fill: white; -fx-font-weight: bold; }
+.menu { -fx-background-color: #e3ebe7; -fx-padding: 15; -fx-pref-width: 170; }
+.primary { -fx-background-color: #1b7f5c; -fx-text-fill: white; }
+.card { -fx-background-color: white; -fx-background-radius: 8; -fx-padding: 14; }
+.card-value { -fx-font-size: 18px; -fx-font-weight: bold; }
+.income { -fx-text-fill: #1b7f5c; }
+.expense { -fx-text-fill: #c0392b; }
+.table-row-cell:selected .table-cell { -fx-text-fill: white; }
+.bar-ok > .bar { -fx-background-color: #1b7f5c; }
+.bar-warning > .bar { -fx-background-color: #e69500; }
+.bar-exceeded > .bar { -fx-background-color: #c0392b; }
+.scroll-pane, .scroll-pane > .viewport { -fx-background-color: transparent; }
